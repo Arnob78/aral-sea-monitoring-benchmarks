@@ -10,7 +10,7 @@ CODE_DIR = os.path.dirname(os.path.abspath(__file__))
 REV_DIR = os.path.dirname(CODE_DIR)          # holds codes/, data/ and outputs/
 OUT_DIR = os.environ.get("ARAL_OUT_DIR", os.path.join(REV_DIR, "outputs"))   # override only for reproducibility checks
 
-# monthly MODIS files written by 00_download_modis.py; set ARAL_RAW_DIR to use another folder
+# monthly MODIS files (see README.md); set ARAL_RAW_DIR to use another folder
 _LOCAL_RAW = os.path.join(REV_DIR, "..", "..", "input_data", "14_ARAL_SEA_Data")
 RAW_DIR = os.environ.get("ARAL_RAW_DIR", _LOCAL_RAW if os.path.isdir(_LOCAL_RAW) else os.path.join(REV_DIR, "data", "modis_raw"))
 NDVI_DIR = os.path.join(RAW_DIR, "modis_ndvi_monthly")      # Aral_NDVI_YYYY_MM.tif, band 1 = NDVI (scaled 1e-4)
@@ -24,7 +24,6 @@ COMPOSITES_CSV = os.path.join(REV_DIR, "data", "modis_composites.csv")  # dated 
 
 # ----------------------------------------------------------------------------- study area
 BOUNDS = (57.5, 42.5, 62.5, 48.0)   # west, south, east, north (degrees, WGS84)
-GEE_PROJECT = os.environ.get("GEE_PROJECT")   # your own Google Earth Engine project, needed by steps 00 and 09
 
 # ----------------------------------------------------------------------------- period
 # NDVI starts in February 2000 (MOD13Q1 has no January 2000 composite), so the common

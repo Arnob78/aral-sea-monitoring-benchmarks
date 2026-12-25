@@ -1,13 +1,12 @@
-"""Step 1: build date-aligned, NoData-masked monthly data cubes (revision).
+"""Step 1: build date-aligned, NoData-masked monthly data cubes.
 
-Corrections with respect to the submitted pipeline
---------------------------------------------------
+Data rules
+----------
 1. Months are matched by calendar DATE parsed from the file name, never by list position.
-   A missing month becomes a NaN layer instead of silently shifting all later months.
+   A missing month becomes a NaN layer.
 2. GEE exports store masked pixels as 0 (GeoTIFF nodata = 0). These are converted to NaN.
-3. ET (MOD16A2GF) is the calendar-month total of step 00_download_modis_et (composite sums
-   weighted by the days they share with the month). LST 2019-02, ET 2012-01 and ET 2019-03, which
-   were missing in the original exports, come from the same step.
+3. ET (MOD16A2GF) is the calendar-month total (composite sums weighted by the days they share with
+   the month).
 4. LST (1 km) and ET (500 m) are mapped to the 250 m NDVI grid by nearest neighbour (the
    coarse cell that contains the NDVI pixel centre); no smoothing is introduced.
 5. Arrays are stored as (pixel, time) so a row is a true pixel time series.
@@ -92,7 +91,7 @@ def main():
                for name, fd in [("NDVI", f_ndvi), ("LST", f_lst), ("ET", f_et), ("ERA5", f_era)]}
     print("missing months:", missing, flush=True)
     if missing["ERA5"]:
-        raise SystemExit("ERA5-Land download incomplete - run 00_download_era5.py first")
+        raise SystemExit("ERA5-Land files incomplete, see the input table in README.md")
 
     with rasterio.open(next(iter(f_ndvi.values()))) as s:
         H, W, tf = s.height, s.width, s.transform
