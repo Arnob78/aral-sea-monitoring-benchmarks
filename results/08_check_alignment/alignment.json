@@ -1,0 +1,17 @@
+{
+  "ndvi": {
+    "values_compared": 149424,
+    "gap_mismatches": 0,
+    "max_abs_difference": 2.9754638752876872e-08
+  },
+  "lst": {
+    "values_compared": 147340,
+    "gap_mismatches": 0,
+    "max_abs_difference": 1.8310547034161573e-06
+  },
+  "et": {
+    "values_compared": 97175,
+    "gap_mismatches": 0,
+    "max_abs_difference": 0.0
+  }
+}

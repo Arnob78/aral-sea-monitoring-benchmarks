@@ -1,0 +1,8 @@
+{
+  "seed": 20261208,
+  "R_bench": 1000,
+  "R_curve": 200,
+  "runtime_s": 356.5282073020935,
+  "n_blocks_main": 4826,
+  "n_edges_main": 3478394
+}

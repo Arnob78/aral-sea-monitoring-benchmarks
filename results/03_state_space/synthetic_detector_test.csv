@@ -1,0 +1,401 @@
+scenario,rep,n_flags,hit_pm6,false_flags,binseg_hit_pm6,binseg_n
+null (no break),0,1,,1,,2
+null (no break),1,3,,3,,6
+null (no break),2,3,,3,,3
+null (no break),3,5,,5,,3
+null (no break),4,2,,2,,1
+null (no break),5,2,,2,,1
+null (no break),6,0,,0,,0
+null (no break),7,1,,1,,0
+null (no break),8,2,,2,,1
+null (no break),9,2,,2,,4
+null (no break),10,2,,2,,1
+null (no break),11,2,,2,,4
+null (no break),12,3,,3,,0
+null (no break),13,2,,2,,7
+null (no break),14,2,,2,,4
+null (no break),15,4,,4,,0
+null (no break),16,3,,3,,2
+null (no break),17,3,,3,,0
+null (no break),18,2,,2,,0
+null (no break),19,1,,1,,3
+null (no break),20,3,,3,,0
+null (no break),21,1,,1,,2
+null (no break),22,4,,4,,0
+null (no break),23,1,,1,,1
+null (no break),24,1,,1,,4
+null (no break),25,3,,3,,0
+null (no break),26,3,,3,,3
+null (no break),27,2,,2,,0
+null (no break),28,3,,3,,4
+null (no break),29,5,,5,,0
+null (no break),30,1,,1,,0
+null (no break),31,1,,1,,0
+null (no break),32,2,,2,,5
+null (no break),33,2,,2,,0
+null (no break),34,0,,0,,2
+null (no break),35,3,,3,,3
+null (no break),36,0,,0,,2
+null (no break),37,0,,0,,2
+null (no break),38,0,,0,,0
+null (no break),39,2,,2,,0
+null (no break),40,4,,4,,4
+null (no break),41,5,,5,,4
+null (no break),42,3,,3,,1
+null (no break),43,2,,2,,0
+null (no break),44,3,,3,,1
+null (no break),45,5,,5,,0
+null (no break),46,3,,3,,1
+null (no break),47,3,,3,,0
+null (no break),48,1,,1,,0
+null (no break),49,1,,1,,5
+null (no break),50,0,,0,,0
+null (no break),51,2,,2,,0
+null (no break),52,1,,1,,7
+null (no break),53,1,,1,,0
+null (no break),54,2,,2,,2
+null (no break),55,4,,4,,0
+null (no break),56,2,,2,,0
+null (no break),57,3,,3,,3
+null (no break),58,0,,0,,2
+null (no break),59,3,,3,,4
+null (no break),60,3,,3,,3
+null (no break),61,3,,3,,2
+null (no break),62,2,,2,,2
+null (no break),63,2,,2,,2
+null (no break),64,3,,3,,6
+null (no break),65,4,,4,,3
+null (no break),66,3,,3,,1
+null (no break),67,3,,3,,0
+null (no break),68,3,,3,,5
+null (no break),69,2,,2,,3
+null (no break),70,3,,3,,5
+null (no break),71,2,,2,,1
+null (no break),72,1,,1,,0
+null (no break),73,2,,2,,1
+null (no break),74,1,,1,,2
+null (no break),75,2,,2,,1
+null (no break),76,0,,0,,0
+null (no break),77,2,,2,,2
+null (no break),78,1,,1,,0
+null (no break),79,1,,1,,0
+null (no break),80,1,,1,,3
+null (no break),81,2,,2,,0
+null (no break),82,0,,0,,4
+null (no break),83,3,,3,,3
+null (no break),84,2,,2,,3
+null (no break),85,3,,3,,1
+null (no break),86,2,,2,,2
+null (no break),87,1,,1,,1
+null (no break),88,2,,2,,0
+null (no break),89,1,,1,,0
+null (no break),90,2,,2,,2
+null (no break),91,4,,4,,1
+null (no break),92,2,,2,,1
+null (no break),93,3,,3,,5
+null (no break),94,3,,3,,5
+null (no break),95,0,,0,,0
+null (no break),96,2,,2,,5
+null (no break),97,0,,0,,2
+null (no break),98,2,,2,,0
+null (no break),99,3,,3,,0
+null (no break),100,2,,2,,0
+null (no break),101,2,,2,,4
+null (no break),102,4,,4,,0
+null (no break),103,1,,1,,0
+null (no break),104,2,,2,,0
+null (no break),105,2,,2,,5
+null (no break),106,3,,3,,0
+null (no break),107,5,,5,,0
+null (no break),108,3,,3,,1
+null (no break),109,3,,3,,1
+null (no break),110,3,,3,,0
+null (no break),111,3,,3,,3
+null (no break),112,1,,1,,1
+null (no break),113,1,,1,,0
+null (no break),114,1,,1,,0
+null (no break),115,2,,2,,3
+null (no break),116,1,,1,,1
+null (no break),117,3,,3,,2
+null (no break),118,2,,2,,2
+null (no break),119,3,,3,,0
+null (no break),120,0,,0,,0
+null (no break),121,3,,3,,0
+null (no break),122,2,,2,,5
+null (no break),123,2,,2,,0
+null (no break),124,2,,2,,1
+null (no break),125,4,,4,,3
+null (no break),126,2,,2,,2
+null (no break),127,0,,0,,1
+null (no break),128,2,,2,,1
+null (no break),129,3,,3,,0
+null (no break),130,5,,5,,0
+null (no break),131,1,,1,,3
+null (no break),132,2,,2,,0
+null (no break),133,2,,2,,2
+null (no break),134,2,,2,,1
+null (no break),135,4,,4,,2
+null (no break),136,1,,1,,3
+null (no break),137,2,,2,,1
+null (no break),138,1,,1,,0
+null (no break),139,2,,2,,1
+null (no break),140,1,,1,,2
+null (no break),141,2,,2,,0
+null (no break),142,2,,2,,4
+null (no break),143,4,,4,,4
+null (no break),144,4,,4,,1
+null (no break),145,1,,1,,2
+null (no break),146,4,,4,,5
+null (no break),147,2,,2,,0
+null (no break),148,3,,3,,0
+null (no break),149,1,,1,,2
+null (no break),150,3,,3,,2
+null (no break),151,3,,3,,4
+null (no break),152,3,,3,,1
+null (no break),153,3,,3,,0
+null (no break),154,2,,2,,3
+null (no break),155,5,,5,,0
+null (no break),156,3,,3,,2
+null (no break),157,1,,1,,5
+null (no break),158,1,,1,,1
+null (no break),159,1,,1,,0
+null (no break),160,1,,1,,2
+null (no break),161,4,,4,,1
+null (no break),162,2,,2,,4
+null (no break),163,2,,2,,2
+null (no break),164,3,,3,,0
+null (no break),165,3,,3,,5
+null (no break),166,2,,2,,0
+null (no break),167,2,,2,,4
+null (no break),168,5,,5,,2
+null (no break),169,1,,1,,4
+null (no break),170,1,,1,,1
+null (no break),171,2,,2,,4
+null (no break),172,3,,3,,6
+null (no break),173,2,,2,,4
+null (no break),174,1,,1,,3
+null (no break),175,1,,1,,6
+null (no break),176,0,,0,,3
+null (no break),177,1,,1,,1
+null (no break),178,2,,2,,0
+null (no break),179,3,,3,,1
+null (no break),180,0,,0,,3
+null (no break),181,2,,2,,1
+null (no break),182,1,,1,,0
+null (no break),183,3,,3,,4
+null (no break),184,2,,2,,3
+null (no break),185,4,,4,,1
+null (no break),186,3,,3,,0
+null (no break),187,3,,3,,2
+null (no break),188,2,,2,,3
+null (no break),189,3,,3,,1
+null (no break),190,2,,2,,0
+null (no break),191,4,,4,,2
+null (no break),192,3,,3,,3
+null (no break),193,3,,3,,1
+null (no break),194,2,,2,,2
+null (no break),195,2,,2,,0
+null (no break),196,3,,3,,1
+null (no break),197,2,,2,,2
+null (no break),198,2,,2,,0
+null (no break),199,3,,3,,0
+break at month 150,0,1,False,1,False,3
+break at month 150,1,1,False,1,True,5
+break at month 150,2,2,False,2,True,5
+break at month 150,3,1,False,1,False,5
+break at month 150,4,2,False,2,False,6
+break at month 150,5,2,False,2,False,4
+break at month 150,6,1,True,0,False,4
+break at month 150,7,0,False,0,True,6
+break at month 150,8,3,False,3,False,4
+break at month 150,9,3,False,3,False,5
+break at month 150,10,4,False,4,False,3
+break at month 150,11,4,False,4,False,5
+break at month 150,12,2,False,2,False,5
+break at month 150,13,0,False,0,False,4
+break at month 150,14,3,False,3,False,3
+break at month 150,15,3,False,3,False,6
+break at month 150,16,1,False,1,False,6
+break at month 150,17,0,False,0,False,3
+break at month 150,18,0,False,0,False,5
+break at month 150,19,4,False,4,False,4
+break at month 150,20,1,False,1,False,7
+break at month 150,21,1,False,1,True,4
+break at month 150,22,1,False,1,False,4
+break at month 150,23,1,False,1,False,3
+break at month 150,24,1,False,1,True,5
+break at month 150,25,0,False,0,False,7
+break at month 150,26,0,False,0,False,4
+break at month 150,27,1,False,1,False,3
+break at month 150,28,3,False,3,False,4
+break at month 150,29,1,False,1,True,5
+break at month 150,30,0,False,0,True,4
+break at month 150,31,3,False,3,True,4
+break at month 150,32,1,False,1,False,3
+break at month 150,33,0,False,0,False,2
+break at month 150,34,1,False,1,False,3
+break at month 150,35,2,False,2,True,5
+break at month 150,36,2,False,2,False,5
+break at month 150,37,0,False,0,True,5
+break at month 150,38,2,False,2,False,5
+break at month 150,39,2,True,1,False,6
+break at month 150,40,1,False,1,False,0
+break at month 150,41,2,False,2,False,4
+break at month 150,42,3,False,3,True,4
+break at month 150,43,1,False,1,False,4
+break at month 150,44,0,False,0,False,5
+break at month 150,45,0,False,0,False,4
+break at month 150,46,1,False,1,True,7
+break at month 150,47,0,False,0,True,5
+break at month 150,48,2,False,2,False,1
+break at month 150,49,2,False,2,True,6
+break at month 150,50,1,False,1,True,5
+break at month 150,51,0,False,0,False,5
+break at month 150,52,1,False,1,True,5
+break at month 150,53,2,False,2,False,4
+break at month 150,54,1,False,1,True,5
+break at month 150,55,2,False,2,False,4
+break at month 150,56,1,False,1,False,5
+break at month 150,57,1,False,1,False,4
+break at month 150,58,2,False,2,False,5
+break at month 150,59,2,False,2,True,5
+break at month 150,60,2,False,2,True,4
+break at month 150,61,2,False,2,True,4
+break at month 150,62,1,False,1,False,3
+break at month 150,63,1,False,1,False,4
+break at month 150,64,3,False,3,False,5
+break at month 150,65,2,False,2,True,5
+break at month 150,66,1,False,1,False,3
+break at month 150,67,1,False,1,False,5
+break at month 150,68,1,False,1,False,7
+break at month 150,69,1,False,1,True,4
+break at month 150,70,2,False,2,False,6
+break at month 150,71,3,True,2,True,6
+break at month 150,72,1,False,1,False,3
+break at month 150,73,2,False,2,True,5
+break at month 150,74,3,False,3,False,5
+break at month 150,75,2,False,2,False,5
+break at month 150,76,2,False,2,True,7
+break at month 150,77,2,False,2,False,5
+break at month 150,78,2,False,2,False,4
+break at month 150,79,1,False,1,False,8
+break at month 150,80,2,False,2,False,5
+break at month 150,81,3,False,3,True,5
+break at month 150,82,0,False,0,False,6
+break at month 150,83,2,False,2,False,4
+break at month 150,84,3,True,2,False,5
+break at month 150,85,1,False,1,False,4
+break at month 150,86,1,False,1,True,4
+break at month 150,87,1,False,1,False,5
+break at month 150,88,1,False,1,False,3
+break at month 150,89,4,False,4,False,6
+break at month 150,90,3,False,3,False,6
+break at month 150,91,1,False,1,False,3
+break at month 150,92,1,False,1,False,5
+break at month 150,93,2,False,2,False,5
+break at month 150,94,1,False,1,False,5
+break at month 150,95,1,False,1,False,4
+break at month 150,96,0,False,0,False,3
+break at month 150,97,0,False,0,True,5
+break at month 150,98,3,False,3,False,4
+break at month 150,99,1,False,1,False,6
+break at month 150,100,2,True,1,False,3
+break at month 150,101,3,True,2,False,3
+break at month 150,102,3,False,3,True,4
+break at month 150,103,1,False,1,False,4
+break at month 150,104,3,True,2,True,5
+break at month 150,105,2,False,2,False,1
+break at month 150,106,4,False,4,False,3
+break at month 150,107,1,False,1,False,6
+break at month 150,108,2,True,1,True,4
+break at month 150,109,3,True,2,False,3
+break at month 150,110,2,False,2,False,3
+break at month 150,111,2,False,2,False,5
+break at month 150,112,2,False,2,False,5
+break at month 150,113,2,False,2,False,5
+break at month 150,114,2,False,2,True,5
+break at month 150,115,2,False,2,False,3
+break at month 150,116,2,True,1,False,7
+break at month 150,117,4,False,4,False,6
+break at month 150,118,2,False,2,False,4
+break at month 150,119,2,False,2,False,4
+break at month 150,120,2,False,2,False,4
+break at month 150,121,3,True,2,True,6
+break at month 150,122,1,False,1,False,4
+break at month 150,123,1,False,1,False,4
+break at month 150,124,1,False,1,True,3
+break at month 150,125,2,False,2,False,7
+break at month 150,126,1,False,1,True,4
+break at month 150,127,1,False,1,False,7
+break at month 150,128,1,False,1,True,6
+break at month 150,129,1,False,1,True,5
+break at month 150,130,1,False,1,True,5
+break at month 150,131,2,False,2,False,6
+break at month 150,132,1,False,1,True,6
+break at month 150,133,2,False,2,False,3
+break at month 150,134,3,False,3,True,4
+break at month 150,135,1,False,1,False,4
+break at month 150,136,0,False,0,False,4
+break at month 150,137,1,False,1,False,6
+break at month 150,138,4,True,3,True,6
+break at month 150,139,3,False,3,True,7
+break at month 150,140,1,False,1,True,4
+break at month 150,141,1,False,1,False,4
+break at month 150,142,3,False,3,False,4
+break at month 150,143,0,False,0,True,4
+break at month 150,144,3,False,3,False,6
+break at month 150,145,1,False,1,False,4
+break at month 150,146,2,False,2,False,4
+break at month 150,147,0,False,0,True,4
+break at month 150,148,0,False,0,False,5
+break at month 150,149,1,False,1,False,6
+break at month 150,150,2,False,2,False,5
+break at month 150,151,2,False,2,False,2
+break at month 150,152,2,False,2,False,4
+break at month 150,153,2,True,1,False,4
+break at month 150,154,0,False,0,False,6
+break at month 150,155,0,False,0,True,5
+break at month 150,156,0,False,0,False,4
+break at month 150,157,2,False,2,False,6
+break at month 150,158,2,False,2,False,2
+break at month 150,159,4,True,3,False,4
+break at month 150,160,2,False,2,False,4
+break at month 150,161,2,False,2,False,6
+break at month 150,162,2,False,2,True,5
+break at month 150,163,2,False,2,True,5
+break at month 150,164,2,False,2,False,4
+break at month 150,165,1,False,1,False,4
+break at month 150,166,2,False,2,True,5
+break at month 150,167,3,False,3,False,3
+break at month 150,168,1,False,1,True,5
+break at month 150,169,2,False,2,False,4
+break at month 150,170,2,False,2,False,1
+break at month 150,171,2,False,2,True,7
+break at month 150,172,1,False,1,False,3
+break at month 150,173,2,False,2,False,7
+break at month 150,174,1,False,1,False,5
+break at month 150,175,4,True,3,False,3
+break at month 150,176,0,False,0,False,4
+break at month 150,177,1,False,1,True,5
+break at month 150,178,3,False,3,False,3
+break at month 150,179,1,False,1,False,2
+break at month 150,180,2,False,2,False,3
+break at month 150,181,2,False,2,False,4
+break at month 150,182,1,False,1,False,4
+break at month 150,183,2,False,2,True,6
+break at month 150,184,3,False,3,False,5
+break at month 150,185,2,False,2,False,5
+break at month 150,186,0,False,0,True,5
+break at month 150,187,1,False,1,False,5
+break at month 150,188,2,False,2,True,4
+break at month 150,189,2,True,1,False,5
+break at month 150,190,0,False,0,True,5
+break at month 150,191,1,False,1,True,7
+break at month 150,192,2,False,2,True,6
+break at month 150,193,2,False,2,False,4
+break at month 150,194,3,False,3,False,4
+break at month 150,195,3,False,3,True,5
+break at month 150,196,2,False,2,False,7
+break at month 150,197,2,True,1,True,5
+break at month 150,198,2,False,2,True,3
+break at month 150,199,2,False,2,False,3

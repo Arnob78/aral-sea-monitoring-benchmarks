@@ -1,0 +1,3 @@
+scenario,mean_flags,detection_rate,false_flags_per_series,binseg_detection_rate,binseg_mean_n
+break at month 150,1.775,0.1,1.675,0.305,4.54
+null (no break),2.155,,2.155,,1.75

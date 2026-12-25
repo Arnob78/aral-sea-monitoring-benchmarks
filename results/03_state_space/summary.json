@@ -1,0 +1,35 @@
+{
+  "eta_selected": 0.02,
+  "eta_training_rmse": {
+    "0.005": 0.6972460623955261,
+    "0.01": 0.6946761044521353,
+    "0.02": 0.6911396748927277,
+    "0.05": 0.6924879834630557,
+    "0.1": 0.6985523624853198,
+    "0.2": 0.7133851257513268
+  },
+  "flags_burnin_LS": {
+    "mean": 3.16,
+    "median": 3.0,
+    "min": 0,
+    "max": 7
+  },
+  "flags_random_init": {
+    "mean": 2.47,
+    "jaccard_between_seeds_mean": 0.7883031746031748,
+    "share_in_first_36_months": 0.26029616724738674
+  },
+  "share_flags_matching_ndvi_changepoint_pm6": 0.379746835443038,
+  "chance_share_matching_pm6": 0.3214409722222222,
+  "coupling_raw_share_significant_offdiag_A": 0.6900826446280992,
+  "coupling_anomaly_share_significant_offdiag_A": 0.2066115702479339,
+  "coupling_raw_share_significant_B": 0.5740740740740741,
+  "coupling_anomaly_share_significant_B": 0.16296296296296298,
+  "coupling_raw_median_abs_offdiag": 0.27833757040361007,
+  "coupling_anomaly_median_abs_offdiag": 0.06033274228457221,
+  "coupling_raw_median_diag": 0.5137105515377673,
+  "coupling_anomaly_median_diag": 0.33208548719892605,
+  "pixels_era5_cells": 49,
+  "pixels_with_et": 36,
+  "runtime_s": 11.899222373962402
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+/outputs*/
+/data/modis_raw/
+/data/modis_et_calendar/
+/data/modis_lst_recovered/
+/data/era5_land_monthly_aggr/
+.DS_Store

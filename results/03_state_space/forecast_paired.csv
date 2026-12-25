@@ -1,0 +1,55 @@
+variable,model,baseline,n,share_lower_rmse,median_rmse_difference
+ndvi,LSS adaptive (online),AR(1),50,0.68,-0.00035350655861139234
+ndvi,LSS adaptive (online),LSS adaptive on anomalies,50,0.14,0.004871472628632367
+ndvi,LSS adaptive (online),LSS frozen after 2012,50,0.7,-0.00026242969773028826
+ndvi,LSS adaptive (online),climatology,50,0.34,0.002357957968836928
+ndvi,LSS adaptive (online),climatology + AR(1) anomaly,50,0.04,0.0073887417315841985
+ndvi,LSS adaptive (online),persistence,50,0.98,-0.005017294710496188
+ndvi,LSS adaptive (online),seasonal naive,50,0.74,-0.00428092533383014
+ndvi,LSS adaptive (online),static VARX (OLS),50,0.32,0.0005660704866294018
+ndvi,LSS adaptive (online),static VARX on anomalies,50,0.1,0.0069250400939509585
+ndvi,LSS adaptive on anomalies,AR(1),50,0.86,-0.007088707748426312
+ndvi,LSS adaptive on anomalies,LSS adaptive (online),50,0.86,-0.004871472628632367
+ndvi,LSS adaptive on anomalies,LSS frozen after 2012,50,0.88,-0.00554952920868745
+ndvi,LSS adaptive on anomalies,climatology,50,0.92,-0.004006336017299562
+ndvi,LSS adaptive on anomalies,climatology + AR(1) anomaly,50,0.2,0.0008829731817818053
+ndvi,LSS adaptive on anomalies,persistence,50,1.0,-0.012022996588721033
+ndvi,LSS adaptive on anomalies,seasonal naive,50,0.98,-0.013566423326125862
+ndvi,LSS adaptive on anomalies,static VARX (OLS),50,0.84,-0.004639755952672629
+ndvi,LSS adaptive on anomalies,static VARX on anomalies,50,0.36,0.0005807520944768017
+lst,LSS adaptive (online),AR(1),49,0.7755102040816326,-0.524701203848764
+lst,LSS adaptive (online),LSS adaptive on anomalies,49,0.0,5.916025885532978
+lst,LSS adaptive (online),LSS frozen after 2012,49,0.3673469387755102,0.006608639261679983
+lst,LSS adaptive (online),climatology,49,0.0,6.049837277817568
+lst,LSS adaptive (online),climatology + AR(1) anomaly,49,0.0,6.201781209761726
+lst,LSS adaptive (online),persistence,49,0.9795918367346939,-0.9904890112785374
+lst,LSS adaptive (online),seasonal naive,49,0.0,4.716999552514438
+lst,LSS adaptive (online),static VARX (OLS),49,0.30612244897959184,0.08239436822171164
+lst,LSS adaptive (online),static VARX on anomalies,49,0.0,5.959567745262275
+lst,LSS adaptive on anomalies,AR(1),49,1.0,-6.582516338201899
+lst,LSS adaptive on anomalies,LSS adaptive (online),49,1.0,-5.916025885532978
+lst,LSS adaptive on anomalies,LSS frozen after 2012,49,1.0,-5.935713608299562
+lst,LSS adaptive on anomalies,climatology,49,0.4489795918367347,0.015925362246573815
+lst,LSS adaptive on anomalies,climatology + AR(1) anomaly,49,0.04081632653061224,0.18504386411919693
+lst,LSS adaptive on anomalies,persistence,49,1.0,-7.070953385624044
+lst,LSS adaptive on anomalies,seasonal naive,49,1.0,-1.3141528780753866
+lst,LSS adaptive on anomalies,static VARX (OLS),49,1.0,-5.840182861584541
+lst,LSS adaptive on anomalies,static VARX on anomalies,49,0.3673469387755102,0.06478581942911621
+et,LSS adaptive (online),AR(1),36,0.7777777777777778,-0.3038969917116532
+et,LSS adaptive (online),LSS adaptive on anomalies,36,0.027777777777777776,3.306467049851711
+et,LSS adaptive (online),LSS frozen after 2012,36,0.6111111111111112,-0.011866282810531814
+et,LSS adaptive (online),climatology,36,0.08333333333333333,2.7787161684756576
+et,LSS adaptive (online),climatology + AR(1) anomaly,36,0.027777777777777776,3.329585276468463
+et,LSS adaptive (online),persistence,36,1.0,-1.384985996086693
+et,LSS adaptive (online),seasonal naive,36,0.08333333333333333,1.512093465269193
+et,LSS adaptive (online),static VARX (OLS),36,0.08333333333333333,0.18812373908705826
+et,LSS adaptive (online),static VARX on anomalies,36,0.027777777777777776,3.1863021414317236
+et,LSS adaptive on anomalies,AR(1),36,1.0,-3.6117340214384352
+et,LSS adaptive on anomalies,LSS adaptive (online),36,0.9722222222222222,-3.306467049851711
+et,LSS adaptive on anomalies,LSS frozen after 2012,36,0.9722222222222222,-3.330282576280807
+et,LSS adaptive on anomalies,climatology,36,0.8888888888888888,-0.36330658597780285
+et,LSS adaptive on anomalies,climatology + AR(1) anomaly,36,0.3888888888888889,0.053803227845123036
+et,LSS adaptive on anomalies,persistence,36,1.0,-4.570825717152376
+et,LSS adaptive on anomalies,seasonal naive,36,1.0,-1.6840825964118566
+et,LSS adaptive on anomalies,static VARX (OLS),36,0.9722222222222222,-3.1392200717948118
+et,LSS adaptive on anomalies,static VARX on anomalies,36,0.5555555555555556,-0.016667186049963867

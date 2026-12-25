@@ -1,0 +1,8 @@
+{
+  "replicates": 200,
+  "dropped_pixels": 353,
+  "share_ndvi_bias_positive": 1.0,
+  "share_ndvi_eps_below_5": 0.0,
+  "ndvi_eps_min": 5.265901787424671,
+  "ndvi_eps_max": 15.551431019490902
+}
