@@ -61,7 +61,7 @@ def files_by_date(folder, pattern):
 def read_band(path, band=1):
     with rasterio.open(path) as s:
         a = s.read(band).astype(np.float32)
-    # files of revision 2 mark NoData as -9999, the original exports as 0
+    # ET and recovered LST files mark NoData as -9999, the other exports as 0
     new = os.path.dirname(path) in (C.ET_CAL_DIR, C.LST_REC_DIR)
     a[a == (C.FILL if new else C.NODATA)] = np.nan
     return a
@@ -191,8 +191,8 @@ def main():
     np.save(C.out(STEP, "era5_precip.npy"), era_p)
     np.save(C.out(STEP, "era5_t2m.npy"), era_t)
 
-    # ---------------------------------------------------------------- trace pixels (reviewer 2)
-    # pixel 0 of the submitted manuscript (row 1258, col 1003) plus the domain pixel with the
+    # ---------------------------------------------------------------- trace pixels
+    # one fixed pixel (row 1258, col 1003) plus the domain pixel with the
     # median mean NDVI among vegetated pixels.
     trace_rc = [(1258, 1003)]
     mean_ndvi = np.nanmean(ndvi, 1)

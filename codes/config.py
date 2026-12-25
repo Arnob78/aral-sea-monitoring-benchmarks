@@ -17,7 +17,7 @@ NDVI_DIR = os.path.join(RAW_DIR, "modis_ndvi_monthly")      # Aral_NDVI_YYYY_MM.
 LST_DIR = os.path.join(RAW_DIR, "modis_lst_monthly")        # Aral_LST_YYYY_MM.tif, band 1 = LST_Day (degC), band 2 = LST_Night
 ET_DIR = os.path.join(RAW_DIR, "modis_et_monthly")          # Aral_ET_YYYY_MM.tif, band 1 = ET (mm / 8 d), band 2 = PET
 LC_DIR = os.path.join(RAW_DIR, "modis_landcover_yearly")    # Aral_LandCover_YYYY.tif, MCD12Q1 LC_Type1
-ERA5_DIR = os.path.join(REV_DIR, "data", "era5_land_monthly_aggr")  # re-downloaded ERA5-Land MONTHLY_AGGR
+ERA5_DIR = os.path.join(REV_DIR, "data", "era5_land_monthly_aggr")  # ERA5-Land MONTHLY_AGGR
 ET_CAL_DIR = os.path.join(REV_DIR, "data", "modis_et_calendar")      # calendar-month ET totals
 LST_REC_DIR = os.path.join(REV_DIR, "data", "modis_lst_recovered")   # LST month missing in the original exports
 COMPOSITES_CSV = os.path.join(REV_DIR, "data", "modis_composites.csv")  # dated source composites per month
@@ -42,10 +42,10 @@ SEED = 20261208
 # ----------------------------------------------------------------------------- split
 # Sensitivity switches; the defaults give the results of the paper.
 #   ARAL_DOMAIN=2012      domain mask and land-cover strata built only from data up to December 2012
-#   ARAL_ET=median        ET as median composite sum x days / 8 (definition of the first revision)
+#   ARAL_ET=median        ET as median composite sum x days / 8 (alternative definition)
 DOMAIN_MODE = os.environ.get("ARAL_DOMAIN", "full")
 ET_DEFINITION = os.environ.get("ARAL_ET", "calendar")
-FILL = -9999.0               # NoData of the files downloaded in revision 2 (a valid 0 stays valid)
+FILL = -9999.0               # NoData of the calendar-month ET and recovered LST files (a valid 0 stays valid)
 
 TRAIN_END = (2012, 12)       # training / selection period: Feb 2000 - Dec 2012; test: Jan 2013 - Dec 2024
 

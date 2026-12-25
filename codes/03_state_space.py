@@ -1,4 +1,4 @@
-"""Step 3: adaptive (liquid) state-space model, baselines and regime-shift tests (revision).
+"""Step 3: adaptive (liquid) state-space model, baselines and regime-shift tests.
 
 Model (one discretisation, used identically here and in the Kalman filter of step 4)
     z(k+1) = A(k) z(k) + B(k) u(k) + e(k)
@@ -7,8 +7,7 @@ Model (one discretisation, used identically here and in the Kalman filter of ste
     Theta(k) = [A(k) B(k)] is updated online by normalised least mean squares (NLMS), i.e. the
     gradient of the squared one-step error of this linear model:
         Theta <- Theta + eta * e x^T / (1 + x^T x),  x = [z(k); u(k)],  e = z(k+1) - Theta x
-    (the tanh factor of the submitted version is removed: it does not belong to the gradient of a
-    linear model). B is learned, not fixed at random values.
+    B is learned together with A.
 
 Information set for the prediction of month k+1: z(k), u(k), Theta(k) (learned from months <= k);
 scaling statistics from the training period only (Feb 2000 - Dec 2012). Test period Jan 2013 -
@@ -19,7 +18,7 @@ is scored only against an observed value. All models are scored on the same mont
 Initialisation
     * "burn-in LS" (primary): Theta0 = ridge least squares on the first 36 months, online learning
       afterwards; regime-shift detection only after month 48
-    * "random" (submitted): A0 = 0.85 I + N(0, 0.05^2), B0 = N(0, 0.05^2); 10 seeds
+    * "random" (sensitivity test): A0 = 0.85 I + N(0, 0.05^2), B0 = N(0, 0.05^2); 10 seeds
 
 Baselines on identical months and information
     persistence, monthly climatology (training), seasonal naive (k-11), AR(1) per variable,
@@ -27,7 +26,7 @@ Baselines on identical months and information
     and the LSS frozen at the end of training.
 
 Regime shifts
-    detector of the submitted version (relative change of ||A||_F > kappa sd, kappa = 3, min
+    detector (relative change of ||A||_F > kappa sd, kappa = 3, min
     separation 5 months), evaluated for: seed reproducibility, burn-in initialisation, synthetic
     series without and with a known break, and agreement with (i) binary-segmentation change
     points of the NDVI anomaly and (ii) MCD12Q1 land-cover class changes at the pixel.
@@ -339,7 +338,7 @@ def main():
         fl, nA = detect(hist, d, DETECT_FROM)
         flags_main[p] = fl
         nA_store[p] = nA
-        # random initialisation, several seeds (submitted configuration, no burn-in)
+        # random initialisation, several seeds (no burn-in)
         flags_seed[p] = []
         for s in range(N_SEEDS):
             r_ = np.random.default_rng(C.SEED + 1000 * p + s)
@@ -382,7 +381,7 @@ def main():
     pd.DataFrame(wil).to_csv(C.out(STEP, "forecast_paired.csv"), index=False)
     print(summ[["rmse_median", "skill_median", "share_beats_persistence", "r_change_median"]].round(3), flush=True)
 
-    # ---------------------------------------------------------------- coupling (R3 comment)
+    # ---------------------------------------------------------------- coupling
     coup = []
     for p, form in [(p, f) for f in ["raw", "anomaly"] for p in range(Pn)]:
         use, Z, U, mu, sd = prep[p]

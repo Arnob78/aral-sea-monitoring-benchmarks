@@ -1,7 +1,7 @@
 """Step 7: sensitivity of the ET results to the definition of monthly ET.
 
 calendar  calendar-month total, composites weighted by shared days (used in the paper)
-median    median of the composite sums x days / 8 (first revision; recovered months included)
+median    median of the composite sums x days / 8 (alternative definition)
 Writes et_median_selected.npy (used by steps 03 and 04 with ARAL_ET=median) and et_definition.csv, the
 agreement of the 50 selected pixels with the domain for both definitions.
 """

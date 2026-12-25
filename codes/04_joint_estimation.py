@@ -1,9 +1,8 @@
-"""Step 4: joint state-input estimation with an augmented Kalman filter (revision).
+"""Step 4: joint state-input estimation with an augmented Kalman filter.
 
 Consistent model: the state block of the augmented transition matrix is exactly the fitted
 discrete-time model of step 3,  z(k+1) = A z(k) + B u(k),  with A and B LEARNED in step 3
-(values at the end of the training period, Dec 2012). The submitted version used I + A for
-fitting but A in the filter, and a random, never-updated B.
+(values at the end of the training period, Dec 2012).
 
 Augmented system   X = [z; u],   X(k+1) = [[A, B], [0, gamma I]] X(k) + w,   y = H X + v
     blind mode      H = [I 0]   (inputs never measured)
@@ -23,7 +22,7 @@ Experiments (evaluation always on the independent period Jan 2013 - Dec 2024)
     E3 assimilation    inputs measured throughout (data assimilation; NOT a recovery test)
     baselines for the input: training climatology of the input; direct regression u ~ z (OLS on
     2000-2012, applied to 2013-2024)
-Sensitivity: B in {learned (LSS), OLS VARX, random N(0, 0.05^2) as submitted}; gamma in {0.8, 0.95, 1}
+Sensitivity: B in {learned (LSS), OLS VARX, random N(0, 0.05^2)}; gamma in {0.8, 0.95, 1}
 Diagnostics: rank, singular values and condition number of the observability matrix, input loading of
 the two weakest right singular vectors, NIS calibration (mean NIS vs dimension, share inside the
 95 % chi-square interval)
@@ -189,7 +188,7 @@ def main():
         Bset = {"learned (LSS)": (m["A_end_train"], m["B_end_train"]),
                 "OLS VARX": (m["A_varx"], m["B_varx"]),
                 "VARX-B, learned A": (m["A_end_train"], m["B_varx"]),      # isolates B (A held fixed)
-                "random (submitted)": (m["A_end_train"], rB.normal(0, 0.05, (d, 2)))}
+                "random": (m["A_end_train"], rB.normal(0, 0.05, (d, 2)))}
         Y = np.hstack([Z, U])
         clim_u = np.zeros_like(U)
         for mo in range(1, 13):
@@ -326,7 +325,7 @@ def main():
 def make_figures(inp, obsd, rec):
     cmap = plt.get_cmap("tab10")
     fig, ax = plt.subplots(1, 2, figsize=(13, 4.5), constrained_layout=True)
-    order = [("E1 blind", "learned (LSS)"), ("E1 blind", "random (submitted)"),
+    order = [("E1 blind", "learned (LSS)"), ("E1 blind", "random"),
              ("E2 withheld after 2012", "learned (LSS)"), ("direct regression u~z", "-"),
              ("input climatology", "-"), ("E3 assimilation (inputs observed)", "learned (LSS)")]
     labels = ["blind\nlearned B", "blind\nrandom B", "withheld 2013-24\nlearned B", "direct\nregression",

@@ -1,4 +1,4 @@
-"""Step 2: structure-based node selection with benchmarks and sensitivity analysis (revision).
+"""Step 2: structure-based node selection with benchmarks and sensitivity analysis.
 
 Method (Qin et al. 2026, adapted to gridded series)
     * nodes = spatial blocks of b x b NDVI pixels (block series = mean of its domain pixels;
@@ -8,19 +8,20 @@ Method (Qin et al. 2026, adapted to gridded series)
     * stratified sampling: n quantile intervals of centrality, block closest to the interval mean
     * representative pixel = domain pixel whose NDVI series correlates best with its block mean
 
-Revision changes
+Design of the comparison
     * selection uses ONLY the selection period Feb 2000 - Dec 2012; validation is reported for
       the selection period and for the independent period Jan 2013 - Dec 2024
     * NDVI, LST and ET are all validated; LST errors are also given in absolute units
     * metrics: aggregate relative error eps (original metric), monthly RMSE / MAE, correlation of
-      the monthly series, correlation of monthly anomalies (seasonal cycle removed), and the
-      ratio of the 2000-2024 linear trends
+      the monthly series, correlation of monthly anomalies (seasonal cycle removed), and
+      linear trends
     * benchmarks (same n, same estimator, R = 1000 replicates each): simple random sampling,
       spatially balanced sampling (systematic sample along a Morton space-filling curve with
       random start), land-cover-stratified random sampling (proportional allocation over the
       MCD12Q1 modal class), NDVI-stratified random sampling (n quantile strata of mean NDVI),
-      and a randomised version of the network design (random block / random pixel inside each
-      centrality interval)
+      a randomised version of the network design (random block and random pixel inside each
+      centrality interval), the network blocks with a random pixel, and random blocks with the
+      best-correlated pixel
     * sensitivity: rho in {0.5..0.9}, block size in {16, 32, 64}, n in {10, 25, 50, 100, 200}
     * domain and sample means are area weighted (cos latitude)
 
@@ -377,7 +378,7 @@ def main():
     chk, _ = network_design(x_sel, dom, 32, 0.7, 50, cache=cache, best=best)
     assert np.array_equal(chk, sel)
     for name, s_, rb, rp in [("same blocks, random pixel", 1, False, True), ("random block, best pixel", 2, True, False)]:
-        rng_a = np.random.default_rng([C.SEED, s_])      # own streams: the draws above stay as they were
+        rng_a = np.random.default_rng([C.SEED, s_])      # separate random streams
         for r in range(R_BENCH):
             idx, _ = network_design(x_sel, dom, 32, 0.7, 50, rng=rng_a, cache=cache, random_block=rb,
                                     random_pixel=rp, best=best)

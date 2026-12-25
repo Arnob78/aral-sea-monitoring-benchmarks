@@ -2,7 +2,7 @@
 
 Code of the manuscript "Evaluation of Structure-Based Node Selection and Joint State-Input Estimation against Simple Benchmarks for Satellite Monitoring of the Aral Sea Region".
 
-Run `bash run_all.sh` in `codes/`. All settings and the random seed (20261208) are in `config.py`. New results go to `outputs/<script name>/`. Python packages: numpy, pandas, scipy, rasterio, matplotlib.
+Run `bash run_all.sh` in `codes/`. All settings and the random seed (20261208) are in `config.py`. New results go to `outputs/<script name>/`. Tested with Python 3.13, numpy 2.5, pandas 2.2, scipy 1.16, rasterio 1.4 and matplotlib 3.10.
 
 | Script | Purpose |
 |---|---|
