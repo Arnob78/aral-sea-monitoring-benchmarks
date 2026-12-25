@@ -10,7 +10,6 @@ Run `bash run_all.sh` in `codes/`. All settings and the random seed (20261208) a
 | `02_node_selection.py` | network design, seven benchmark designs, sensitivity to the settings |
 | `03_state_space.py` | adaptive state-space model, forecast benchmarks, scored pairs, tests of the flags |
 | `04_joint_estimation.py` | augmented Kalman filter, observability, recovery of inputs, reconstruction of states |
-| `05_paper_figures.py`, `06_paper_numbers.py` | figures, tables and every number quoted in the paper (`numbers.json`) |
 | `07_et_definition.py` | sensitivity to the definition of monthly ET |
 | `08_check_alignment.py` | check of the pixel index and time series against the files |
 | `10_selection_stability.py` | network design after removing a few random pixels |
@@ -37,7 +36,7 @@ The calendar-month ET total divides each composite sum by its length in days, mu
 - `data/selected_pixels_monthly.csv`: monthly NDVI, LST, ET, precipitation and air temperature of the 50 selected pixels, February 2000 to December 2024 (empty: no valid data)
 - `data/modis_composites.csv`: start dates of the source composites behind every monthly value
 - `data/`: calendar, monthly coverage, domain climate and traced pixels
-- `results/<script name>/`: result tables of the paper. The prefixes `domain2012_` and `et_median_` mark the two sensitivity runs.
+- `results/<script name>/`: result tables of the paper. `results/06_paper_numbers/numbers.json` collects the numbers quoted in the paper. The scripts that draw the figures and format the tables are not included. The prefixes `domain2012_` and `et_median_` mark the two sensitivity runs.
 
 The full monthly rasters are not included.
 

@@ -23,5 +23,3 @@ export ARAL_ET=median
 run outputs_et_median 03_state_space
 run outputs_et_median 04_joint_estimation
 unset ARAL_ET
-run outputs 05_paper_figures
-run outputs 06_paper_numbers
