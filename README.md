@@ -2,10 +2,11 @@
 
 Code of the manuscript "Evaluation of Structure-Based Node Selection and Joint State-Input Estimation against Simple Benchmarks for Satellite Monitoring of the Aral Sea Region".
 
-Run `bash run_all.sh` in `codes/`. All settings and the random seed (20261208) are in `config.py`. New results go to `outputs/<script name>/`. Tested with Python 3.13, numpy 2.5, pandas 2.2, scipy 1.16, rasterio 1.4 and matplotlib 3.10.
+Run the scripts in `codes/` in the order of their numbers. All settings and the random seed (20261208) are in `config.py`. New results go to `outputs/<script name>/`. Tested with Python 3.13, numpy 2.5, pandas 2.2, scipy 1.16, rasterio 1.4 and matplotlib 3.10.
 
 | Script | Purpose |
 |---|---|
+| `00_download_modis_et.py` | calendar-month ET totals from the dated composites on Google Earth Engine, list of the source composites |
 | `01_prepare_data.py` | date-matched, NoData-masked pixel x month arrays, analysis domain, trace of one pixel |
 | `02_node_selection.py` | network design, seven benchmark designs, sensitivity to the settings |
 | `03_state_space.py` | adaptive state-space model, forecast benchmarks, scored pairs, tests of the flags |
@@ -14,11 +15,11 @@ Run `bash run_all.sh` in `codes/`. All settings and the random seed (20261208) a
 | `08_check_alignment.py` | check of the pixel index and time series against the files |
 | `10_selection_stability.py` | network design after removing a few random pixels |
 
-Switches (environment variables): `ARAL_DOMAIN=2012` builds the domain only from data up to December 2012. `ARAL_ET=median` uses the median composite sum x days / 8. `ARAL_OUT_DIR` sets the output folder and `ARAL_RAW_DIR` the folder of the monthly MODIS files.
+Switches (environment variables): `ARAL_DOMAIN=2012` builds the domain only from data up to December 2012. `ARAL_ET=median` uses the median composite sum x days / 8. `ARAL_OUT_DIR` sets the output folder (use a separate one for each sensitivity run; steps 03 and 04 with `ARAL_ET=median` need the outputs of steps 01, 02 and 07 in it) and `ARAL_RAW_DIR` the folder of the monthly MODIS files.
 
 ## Input files
 
-The download from Google Earth Engine is not part of this repository. The code expects these monthly GeoTIFF files (EPSG:4326, window 57.5-62.5 E, 42.5-48.0 N). The paths are set in `config.py`.
+ET, the recovered LST month and the list of composites are produced by `00_download_modis_et.py`, which needs your own Google Earth Engine account (`export GEE_PROJECT=<your project>`). The download of the other files is not part of this repository. The code expects these monthly GeoTIFF files (EPSG:4326, window 57.5-62.5 E, 42.5-48.0 N). The paths are set in `config.py`.
 
 | Files | Content | NoData |
 |---|---|---|

@@ -15,7 +15,6 @@ _LOCAL_RAW = os.path.join(REV_DIR, "..", "..", "input_data", "14_ARAL_SEA_Data")
 RAW_DIR = os.environ.get("ARAL_RAW_DIR", _LOCAL_RAW if os.path.isdir(_LOCAL_RAW) else os.path.join(REV_DIR, "data", "modis_raw"))
 NDVI_DIR = os.path.join(RAW_DIR, "modis_ndvi_monthly")      # Aral_NDVI_YYYY_MM.tif, band 1 = NDVI (scaled 1e-4)
 LST_DIR = os.path.join(RAW_DIR, "modis_lst_monthly")        # Aral_LST_YYYY_MM.tif, band 1 = LST_Day (degC), band 2 = LST_Night
-ET_DIR = os.path.join(RAW_DIR, "modis_et_monthly")          # Aral_ET_YYYY_MM.tif, band 1 = ET (mm / 8 d), band 2 = PET
 LC_DIR = os.path.join(RAW_DIR, "modis_landcover_yearly")    # Aral_LandCover_YYYY.tif, MCD12Q1 LC_Type1
 ERA5_DIR = os.path.join(REV_DIR, "data", "era5_land_monthly_aggr")  # ERA5-Land MONTHLY_AGGR
 ET_CAL_DIR = os.path.join(REV_DIR, "data", "modis_et_calendar")      # calendar-month ET totals
